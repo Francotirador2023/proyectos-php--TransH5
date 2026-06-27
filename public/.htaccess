@@ -1,0 +1,11 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Si la petición NO corresponde a un archivo físico existente
+    RewriteCond %{REQUEST_FILENAME} !-f
+    # Si la petición NO corresponde a un directorio físico existente
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # Redirigir toda la petición al Front Controller index.php
+    RewriteRule ^(.*)$ index.php [QSA,L]
+</IfModule>

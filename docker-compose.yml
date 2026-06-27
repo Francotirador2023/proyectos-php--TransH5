@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  # Servidor Web Apache + PHP 8.2
+  app:
+    build: .
+    container_name: transfrio_app
+    ports:
+      - "8090:80"
+    volumes:
+      - .:/var/www/html
+    depends_on:
+      - db
+
+  # Base de Datos MariaDB (Puerto 3309 en el host para evitar colisiones locales)
+  db:
+    image: mariadb:10.11
+    container_name: transfrio_db
+    ports:
+      - "3309:3306"
+    environment:
+      MYSQL_ALLOW_EMPTY_PASSWORD: "yes"
+      MYSQL_DATABASE: "transfrio_h5"
+    volumes:
+      # Carga automáticamente el esquema e inicialización SQL al encender por primera vez
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/schema.sql

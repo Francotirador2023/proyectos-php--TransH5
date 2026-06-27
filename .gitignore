@@ -1,0 +1,18 @@
+# Ignorar caché local de base de datos (contiene credenciales/puertos del entorno de pruebas)
+config/db_cache.json
+
+# Ignorar archivos locales de sesiones de usuarios
+sessions/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de configuración de editores (VS Code, PhpStorm)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
