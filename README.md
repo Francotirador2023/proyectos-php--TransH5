@@ -1,10 +1,10 @@
-# 🚘 Transfrio H5 - Sistema de Cotización y Gestión (PHP MVC + REST API)
+# Transfrio H5 - Sistema de Cotización y Gestión (PHP MVC + REST API)
 
 Este es un proyecto backend desarrollado desde cero en **PHP 8.x (Vanilla)** que implementa una arquitectura **Modelo-Vista-Controlador (MVC)** limpia, segura y de alto rendimiento. Fue diseñado a la medida de los requerimientos de la oferta de **CCAPA Tecnologías**, ambientándose en el sector de fabricación de furgones refrigerados.
 
 ---
 
-## 🛠️ Características Principales (Requerimientos de la Vacante)
+## Características Principales: 
 
 1. **Patrón de Arquitectura MVC Propio:** Implementado sin frameworks externos. Demuestra un dominio sólido de la arquitectura orientada a objetos (OOP), enrutamiento HTTP dinámico y mapeo de controladores.
 2. **Autocargador PSR-4 Nativo:** Implementa `spl_autoload_register` para resolver namespaces (`App\`) dinámicamente. Esto garantiza una ejecución **zero-config** (no requiere correr `composer install` para funcionar en entornos locales como WampServer/XAMPP).
@@ -51,7 +51,7 @@ proyectos php/
 
 ---
 
-## 🚀 Guía de Instalación y Uso Local
+## Guía de Instalación y Uso Local
 
 ### 1. Requisitos
 * Servidor local con soporte PHP 7.4 / 8.x (por ejemplo: **WampServer** o **XAMPP**).
